@@ -2,7 +2,7 @@
 
 - Clone
 ```
-git clone https://github.com/Unknowns01/device_xiaomi_miatoll-kernel.git -b nexus-v3.5 device/xiaomi/miatoll-kernel
+git clone https://github.com/Unknowns01/device_xiaomi_miatoll-kernel.git -b nexus-v5.0 device/xiaomi/miatoll-kernel
 ```
 
 - Do This In DT
